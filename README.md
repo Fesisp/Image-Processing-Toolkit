@@ -1,15 +1,17 @@
 # Image Processing Toolkit 🖼️📦
 
-[![PyPI](https://img.shields.io/badge/PyPI-Package-3775A9?logo=pypi&logoColor=white)](https://pypi.org/)
 [![Python](https://img.shields.io/badge/Python-3.8%2B-blue?logo=python&logoColor=white)](https://www.python.org/)
-[![Build Status](https://img.shields.io/badge/Tests-Passing-brightgreen?logo=pytest&logoColor=white)]()
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
-A modular, production-ready Python package and Command-Line Interface (CLI) for digital image processing, structural similarity computation, color histogram analysis, and visual transformations. Built on top of `scikit-image`, `Pillow`, `NumPy`, and `matplotlib`.
+A Python package and Command-Line Interface (CLI) for digital image processing, structural similarity computation, color histogram analysis, and visual transformations. Built on top of `scikit-image`, `Pillow`, `NumPy`, and `matplotlib`.
 
 ---
 
-## 📌 Overview
+## Where to start
+
+Compare two images of the same dimensions. The SSIM score summarizes similarity, while the difference map helps locate changes. See the [implementation](image_processing/) and [test cases](tests/) alongside the API and CLI examples below.
+
+## Overview
 
 **Image Processing Toolkit** addresses the need for a simple, extensible, and clean interface to common computer vision and image manipulation tasks. It simplifies operations like computing structural similarity indexes (SSIM), color histogram matching, dimensional scaling, rotation, blurring, and contrast adjustment without requiring users to write verbose boilerplate code.
 
